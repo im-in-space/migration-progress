@@ -1,11 +1,11 @@
-im-in.space is moving to a new server. Its name: **TVD**.
+im-in.space is moving to a new server. Its name: **TBD**.
 
 
 ## Progress
 - [ ] Get the new server
 - [ ] Basic configuration
 - [ ] Setup new backup
-- [ ] Setup maintenance page
+- [ ] Setup maintenance page and send an announcement
 
 ### Mastodon
 
@@ -22,6 +22,8 @@ im-in.space is moving to a new server. Its name: **TVD**.
 - [ ] Rebuild of the users' timelines
 - [ ] Build of the Elasticsearch index
 - [ ] Transfer of possible remaining attachments in the background
+
+
 
 <style>
 ul.task-list {
