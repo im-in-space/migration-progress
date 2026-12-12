@@ -1,32 +1,27 @@
-im-in.space is moving to a new server. Its name: [Lucy](https://en.wikipedia.org/wiki/Lucy_(spacecraft)).
+im-in.space is moving to a new server. Its name: **TVD**.
 
 
 ## Progress
-- [x] Get the new server
-- [x] Basic configuration
-- [x] Setup new backup
-
-Apps:
-
-- [x] Mastodon
-- [x] Halcyon 
-- [x] Pinafore
+- [ ] Get the new server
+- [ ] Basic configuration
+- [ ] Setup new backup
+- [ ] Setup maintenance page
 
 ### Mastodon
 
-- [x] Installation of dependencies
-- [x] Installation of Mastodon
-- [x] Copy of our .env
-- [x] First transfert of the attachments
-- [x] Stop the instance on the old server (Mastodon/Sidekiq/Streaming/Tor)
-- [x] Change DNS
-- [x] Dump the DB/Redis for transfert
-- [x] Transfert the DB/Redis to the new server
-- [x] Restore of the DB/Redis
-- [x] Start the install on the new server (Mastodon/Sidekiq/Streaming/Tor)
-- [x] Rebuild of the users' timelines
-- [x] Build of the Elasticsearch index
-- [x] Transfert of possible remaining attachments in the background
+- [ ] Installation of dependencies
+- [ ] Installation of Mastodon
+- [ ] Copy of our .env
+- [ ] First transfer of the attachments
+- [ ] Stop services on the old server
+- [ ] Change DNS
+- [ ] Dump the DB/Redis for transfer
+- [ ] Transfer the DB/Redis to the new server
+- [ ] Restore of the DB/Redis
+- [ ] Start services on the new server
+- [ ] Rebuild of the users' timelines
+- [ ] Build of the Elasticsearch index
+- [ ] Transfer of possible remaining attachments in the background
 
 <style>
 ul.task-list {
